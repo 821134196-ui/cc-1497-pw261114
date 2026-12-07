@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "closure-engine"
+version = "0.1.0"
+description = "Partitioned transitive-closure engine with pointwise delivery and round barriers"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["closure_engine"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
